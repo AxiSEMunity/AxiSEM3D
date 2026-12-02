@@ -19,6 +19,7 @@ namespace io {
   //////////////////// input/output dirs ////////////////////
   extern std::string gInputDirectory;
   extern std::string gOutputDirectory;
+  extern bool gUseDefaultParameters;
 
   // check dir existence
   bool
