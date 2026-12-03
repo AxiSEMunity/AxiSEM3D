@@ -14,14 +14,6 @@
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 
-********************* WARNING FROM AxiSEM3D ********************
-FROM: io::verifyDirectories
-WHAT: Output directory exists; old output renamed to
-      output__backup_at_2026-12-02T17:51:47
-TIME: 2026-12-02T17:51:47
-****************************************************************
-
-
 ========================== Exodus Mesh =========================
 Overview________________________________________________________
   Exodus file           =  global_mesh__prem_ani__50s.e
@@ -145,7 +137,7 @@ sum Nr  =  32945
 =========================== Time Step ==========================
 Δt determined by mesh  =  0.1432
    Courant number      =  0.6
-   location (r,θ)      =  [6.35118e+06, 0.16567]
+   location (r,θ)      =  [6.35118e+06, 1.28241]
 Δt enforced by user    =  NONE
 Δt to be used          =  0.1432
 ================================================================
@@ -182,7 +174,6 @@ Solid-fluid boundary____________________________________________
   Σ                                     =  514
 Domain decomposition____________________________________________
   # sub-domains (nproc)                 =  1
-  # rank-to-rank communications         =  0
 ================================================================
 
 
@@ -237,18 +228,12 @@ TTTTTTTTTTTTTTTTTTT NEWMARK TIME LOOP STARTS TTTTTTTTTTTTTTTTTTT
 TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT
 
 
-  wave propagation time / sec  =  18.0432
   time step / num total steps  =  1000 / 1573 (63%)
-  elapsed wall-clock time / h  =  0.00801385
-  est. remaining w-c time / h  =  0.00459194
-  est. aggregate w-c time / h  =  0.0126058
 
 
 TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT
 TTTTTTTTTTTTTTTTTT NEWMARK TIME LOOP FINISHES TTTTTTTTTTTTTTTTTT
 TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT
 
-wave propagation time / sec  =  100.24
 total # time steps finished  =  1573
-elapsed wall-clock time / h  =  0.0125751
 
