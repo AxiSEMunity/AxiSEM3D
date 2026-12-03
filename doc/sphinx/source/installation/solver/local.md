@@ -89,6 +89,7 @@ Output:
 Usage: axisem3d [options]
   --input   <dir>   Input directory (default: ./input)
   --output  <dir>   Output directory (default: ./output)
+  --no-defaults     Do not fill missing inparam keys with built-in defaults
   --version         Print version information
   --help, -h        Print this help message
  ```
