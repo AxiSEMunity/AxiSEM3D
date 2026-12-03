@@ -84,8 +84,8 @@ namespace {
         // if the key exists in inputParameter, recurse
         if (found) {
           fillNode((*it).second, *found);
-        } 
-        // if the key does not exist in inputParameter, 
+        }
+        // if the key does not exist in inputParameter,
         // and is not empty in the defaultParameter, copy from the default
         else if (!isUnset((*it).second)) {
           inputParameter[key] = (*it).second;
@@ -95,8 +95,8 @@ namespace {
     }
     // if the sequence in inputParameter is unset, copy from default
     if (defaultParameter.IsSequence() && isUnset(inputParameter)) {
-        inputParameter = defaultParameter;
-        return;
+      inputParameter = defaultParameter;
+      return;
     }
   }
 } // namespace
@@ -181,7 +181,7 @@ InparamYAML::preprocess(std::vector<std::string>& lines, const std::string& labe
   return strArr;
 }
 
-// fill entires from another YAML parameter tree, typically from the default 
+// fill entires from another YAML parameter tree, typically from the default
 void
 InparamYAML::fillFrom(const InparamYAML& src) {
   fillNode(src.mRoot, mRoot);

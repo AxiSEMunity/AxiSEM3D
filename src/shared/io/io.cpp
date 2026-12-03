@@ -89,12 +89,13 @@ namespace io {
         std::exit(0);
       } else if (arg == "--help" || arg == "-h") {
         if (mpi::root()) {
-          std::cout << "Usage: axisem3d [options]\n"
-                    << "  --input   <dir>   Input directory (default: ./input)\n"
-                    << "  --output  <dir>   Output directory (default: ./output)\n"
-                    << "  --no-defaults     Do not fill missing inparam keys with built-in defaults\n"
-                    << "  --version         Print version information\n"
-                    << "  --help, -h        Print this help message\n";
+          std::cout
+              << "Usage: axisem3d [options]\n"
+              << "  --input   <dir>   Input directory (default: ./input)\n"
+              << "  --output  <dir>   Output directory (default: ./output)\n"
+              << "  --no-defaults     Do not fill missing inparam keys with built-in defaults\n"
+              << "  --version         Print version information\n"
+              << "  --help, -h        Print this help message\n";
         }
         std::exit(0);
       } else {

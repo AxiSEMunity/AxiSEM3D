@@ -48,7 +48,7 @@ class InparamYAML {
     mRoot = root;
   }
 
-  // fill leaves missing from this tree from the src tree. Used 
+  // fill leaves missing from this tree from the src tree. Used
   // for setting default values for parameters.
   void
   fillFrom(const InparamYAML& src);
