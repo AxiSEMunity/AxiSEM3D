@@ -14,6 +14,14 @@
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 
+********************* WARNING FROM AxiSEM3D ********************
+FROM: io::verifyDirectories
+WHAT: Output directory exists; old output renamed to
+      output__backup_at_2026-12-02T17:51:47
+TIME: 2026-12-02T17:51:47
+****************************************************************
+
+
 ========================== Exodus Mesh =========================
 Overview________________________________________________________
   Exodus file           =  global_mesh__prem_ani__50s.e
@@ -207,9 +215,9 @@ VIRGINIA_201108231751A ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 ======================== Simulation Time =======================
 Δt of simulation          =  0.1432
 t0 determined by sources  =  -125
-t1 specified by user      =  1800
-[t0, t1] used by solver   =  [-125.014, 1800.02]
-# time steps              =  13444
+t1 specified by user      =  100
+[t0, t1] used by solver   =  [-125.014, 100.097]
+# time steps              =  1573
 ================================================================
 
 
@@ -230,89 +238,17 @@ TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT
 
 
   wave propagation time / sec  =  18.0432
-  time step / num total steps  =  1000 / 13444 (7%)
-  elapsed wall-clock time / h  =  0.00804266
-  est. remaining w-c time / h  =  0.100083
-  est. aggregate w-c time / h  =  0.108126
-
-  wave propagation time / sec  =  161.243
-  time step / num total steps  =  2000 / 13444 (14%)
-  elapsed wall-clock time / h  =  0.0160247
-  est. remaining w-c time / h  =  0.0916931
-  est. aggregate w-c time / h  =  0.107718
-
-  wave propagation time / sec  =  304.443
-  time step / num total steps  =  3000 / 13444 (22%)
-  elapsed wall-clock time / h  =  0.0240165
-  est. remaining w-c time / h  =  0.0836095
-  est. aggregate w-c time / h  =  0.107626
-
-  wave propagation time / sec  =  447.643
-  time step / num total steps  =  4000 / 13444 (29%)
-  elapsed wall-clock time / h  =  0.0320206
-  est. remaining w-c time / h  =  0.0756007
-  est. aggregate w-c time / h  =  0.107621
-
-  wave propagation time / sec  =  590.843
-  time step / num total steps  =  5000 / 13444 (37%)
-  elapsed wall-clock time / h  =  0.0400222
-  est. remaining w-c time / h  =  0.0675894
-  est. aggregate w-c time / h  =  0.107612
-
-  wave propagation time / sec  =  734.043
-  time step / num total steps  =  6000 / 13444 (44%)
-  elapsed wall-clock time / h  =  0.0480379
-  est. remaining w-c time / h  =  0.0595991
-  est. aggregate w-c time / h  =  0.107637
-
-  wave propagation time / sec  =  877.243
-  time step / num total steps  =  7000 / 13444 (52%)
-  elapsed wall-clock time / h  =  0.0560631
-  est. remaining w-c time / h  =  0.0516101
-  est. aggregate w-c time / h  =  0.107673
-
-  wave propagation time / sec  =  1020.44
-  time step / num total steps  =  8000 / 13444 (59%)
-  elapsed wall-clock time / h  =  0.0640703
-  est. remaining w-c time / h  =  0.0435998
-  est. aggregate w-c time / h  =  0.10767
-
-  wave propagation time / sec  =  1163.64
-  time step / num total steps  =  9000 / 13444 (66%)
-  elapsed wall-clock time / h  =  0.0720926
-  est. remaining w-c time / h  =  0.0355977
-  est. aggregate w-c time / h  =  0.10769
-
-  wave propagation time / sec  =  1306.84
-  time step / num total steps  =  10000 / 13444 (74%)
-  elapsed wall-clock time / h  =  0.0802909
-  est. remaining w-c time / h  =  0.0276522
-  est. aggregate w-c time / h  =  0.107943
-
-  wave propagation time / sec  =  1450.04
-  time step / num total steps  =  11000 / 13444 (81%)
-  elapsed wall-clock time / h  =  0.0887195
-  est. remaining w-c time / h  =  0.0197119
-  est. aggregate w-c time / h  =  0.108431
-
-  wave propagation time / sec  =  1593.24
-  time step / num total steps  =  12000 / 13444 (89%)
-  elapsed wall-clock time / h  =  0.0968703
-  est. remaining w-c time / h  =  0.0116567
-  est. aggregate w-c time / h  =  0.108527
-
-  wave propagation time / sec  =  1736.44
-  time step / num total steps  =  13000 / 13444 (96%)
-  elapsed wall-clock time / h  =  0.104896
-  est. remaining w-c time / h  =  0.00358261
-  est. aggregate w-c time / h  =  0.108479
+  time step / num total steps  =  1000 / 1573 (63%)
+  elapsed wall-clock time / h  =  0.00801385
+  est. remaining w-c time / h  =  0.00459194
+  est. aggregate w-c time / h  =  0.0126058
 
 
 TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT
 TTTTTTTTTTTTTTTTTT NEWMARK TIME LOOP FINISHES TTTTTTTTTTTTTTTTTT
 TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT
 
-wave propagation time / sec  =  1800.17
-total # time steps finished  =  13444
-elapsed wall-clock time / h  =  0.108461
+wave propagation time / sec  =  100.24
+total # time steps finished  =  1573
+elapsed wall-clock time / h  =  0.0125751
 

@@ -1,4 +1,12 @@
 
+
+# parameters for the time axis of the simulation
+time_axis:
+    # what: record length (the end time in seismograms)
+    # type: double
+    # note: the start time depends on the source-time functions
+    record_length: 100.
+
 ######################### sources #########################
 # what: list of sources
 # type: array of objects
